@@ -4,8 +4,8 @@
 
 ### Contents
 
-[Requirements]()  
-[Design]()  
+[Requirements](https://github.com/technakal/techdegree-unit-04/wiki/Requirements)  
+[Design](https://github.com/technakal/techdegree-unit-04/wiki/Design)  
 [Development Documentation]()  
 
 ### Project Explanation
