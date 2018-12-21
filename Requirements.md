@@ -9,6 +9,7 @@
 | Keyboard_Letter | |
 | Letter_Placeholder | |
 | Loss_Message | |
+| Onscreen_Letter | |
 | Phrase | |
 | Phrase_Class | |
 | Player_Heart | |
@@ -23,6 +24,8 @@
 
 # Functional Requirements
 
+## Priority 1
+
 1. When the user loads the Game, the Game shall select the Phrase.
 2. When the Game selects the Phrase, the Game shall display the Letter_Placeholder for each letter in the Phrase.
 3. When the Guessed_Letter is in the Phrase, the Game shall replace each Letter_Placeholder corresponding to the Guessed_Letter with the Guessed_Letter.
@@ -31,8 +34,12 @@
 6. When the Game begins, the Heart_Container shall contain five Player_Hearts.
 7. When the Heart_Container contains no more Player_Hearts, the Game shall display the Loss_Message.
 8. The Game shall display the Keyboard on the User_Interface.
-9. When the user presses the Keyboard_Letter, the Game shall determine whether the Guessed_Letter is in the Phrase.
-10. When the Keyboard_Letter is pressed, the Game shall disable the Keyboard_Letter.
+9. When the user presses the Onscreen_Letter, the Game shall determine whether the Guessed_Letter is in the Phrase.
+10. When the user presses the Onscreen_Letter, the Game shall disable the Onscreen_Letter.
+
+## Priority 2
+11. When the user presses the Keyboard_Letter, the Game shall determine whether the Guessed_Letter is in the Phrase.
+10. When the user presses the Keyboard_Letter, the Game shall disable the Keyboard_Letter.
 
 # Constraints
 1. The Game shall store manage the Game using the Game_Class.
