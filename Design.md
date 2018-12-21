@@ -107,3 +107,10 @@ Once the game is completed, the Start Game button should reset the game.
 * Reset the keyboard.
 * Reset the Heart_Container.
 * Reset the `Game.misses`.
+
+# Colors and Fonts
+* Primary Color: #731dd8
+* Secondary Color: #48a9a6
+* Accent Color: #ea526f
+* Light Color: #e9f1f7
+* Dark Color: #283044
