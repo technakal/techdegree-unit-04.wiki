@@ -94,3 +94,16 @@ class Phrase {
 
 }
 ```
+
+# app.js
+* Create an instance of the Game.
+* Add event listeners for the start button. Calls Game.startGame()
+* Add event listeners to the onscreen keyboard. Calls Game.handleInteraction().
+* Add event listeners to the real-life keyboard. Calls Game.handleInteraction().
+
+# Resetting the Game
+Once the game is completed, the Start Game button should reset the game.
+* Remove all `li` elements.
+* Reset the keyboard.
+* Reset the Heart_Container.
+* Reset the `Game.misses`.
