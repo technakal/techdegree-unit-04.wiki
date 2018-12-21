@@ -1,3 +1,5 @@
+[Project Guide](https://drive.google.com/file/d/1r1oBLk7w5KXnQRBuPmVo0EDNeY_I7EjW/view)
+
 # Glossary
 | **Term** | **Definition** |
 | -------- | -------------- |
