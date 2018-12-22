@@ -109,8 +109,21 @@ Once the game is completed, the Start Game button should reset the game.
 * Reset the `Game.misses`.
 
 # Colors and Fonts
-* Primary Color: #731dd8
-* Secondary Color: #48a9a6
-* Accent Color: #ea526f
-* Light Color: #e9f1f7
-* Dark Color: #283044
+## Background
+### Sunrise
+* Sun: #fffcff
+* Sunrise yellow: #fffe4b
+* Sunrise orange: #fe801c
+* Sunrise red: #f0503a
+* Sunrise purple: #2c1e48
+
+### Midfield Mountains
+* Light purple: #8c6287
+* Mid purple: #524a86
+* Dark purple: #2c1e48
+* Mountain blue: #63529e
+
+### Foreground Set
+* Evergreen: #31291e
+* Dry grass: #fe801c
+* Grass green: #678e3b
